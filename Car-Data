@@ -1,0 +1,11 @@
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+df=pd.DataFrame(info)
+df.isnull().sum()
+avg_price=np.mean(df['Price'])
+min_mil=np.min(df['Mileage'])
+max_h=np.max(df['Horse_Power'])
+sns.barplot(data=df,x='Horse_Power',y='Price',hue='Brand')
+plt.title('Horse power VS Price')
